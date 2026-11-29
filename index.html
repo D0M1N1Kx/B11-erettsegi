@@ -19,8 +19,25 @@
 
         <main class="app-main">
             <section id="home" class="tab-content active">
-                <h2>Kezdőoldal</h2>
-                <!-- TODO -->
+                <div class="container">
+                    <div class="city-select-container">
+                        <p>Válassza ki a várost:
+                            <select id="city-select">
+                                <option value="beograd">Belgrad</option>
+                                <option value="palic">Palics</option>
+                                <option value="subotica">Szabadka</option>
+                                <option value="kikinda">Nagykikinda</option>
+                                <option value="palic">Palics</option>
+                                <option value="sombor">Zombor</option>
+                                <option value="zlatibor">Zlatibor</option>
+                                <option value="soko-banja">Soko Banja</option>
+                                <option value="nis">Niš</option>
+                                <option value="kragujevac">Kragujevac</option>
+                            </select>
+                        </p>
+                    </div>
+                    <div id="iframe-container"></div>
+                </div>
             </section>
 
             <section id="about" class="tab-content">
