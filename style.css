@@ -1,5 +1,6 @@
 * {
     box-sizing: border-box;
+    color: white;
 }
 
 .tab-content {
@@ -9,3 +10,45 @@
 .tab-content.active {
     display: block;
 }
+body {
+    background: linear-gradient(to bottom, #0c4c8b, #87CEFA);
+    min-height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+header {
+    background: rgba(15, 40, 65, 0.9);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+button {
+    justify-content: center;
+    gap: 10px;
+    background: #1E90FF;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    border: 1px solid black;
+}
+
+button:hover,
+button.active {
+    background: #0052cc8c;
+}
+
+.app-main{
+    padding: 15px;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+}
+
+
