@@ -1,6 +1,3 @@
-/**
- * A tabok közötti váltás kezelése a data-tab attribútum alapján.
- */
 function initTabs() {
     const tabButtons = document.querySelectorAll('.tab-btn');
     const tabContents = document.querySelectorAll('.tab-content');
