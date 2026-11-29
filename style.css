@@ -1,0 +1,12 @@
+/* Alap tab-kezelés – a vizuális stílusokat ide érdemes kibővíteni */
+* {
+    box-sizing: border-box;
+}
+
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}

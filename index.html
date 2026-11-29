@@ -1,12 +1,44 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hu">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Időjárás előrejelzés</title>
     <link href="style.css" rel="stylesheet">
 </head>
 <body>
+    <div class="app-container">
+        <header class="app-header">
+            <h1>Időjárás előrejelzés – utazási iroda</h1>
+            <nav class="tab-nav">
+                <button type="button" class="tab-btn active" data-tab="home">Kezdőoldal</button>
+                <button type="button" class="tab-btn" data-tab="about">A szerzőről</button>
+                <button type="button" class="tab-btn" data-tab="guide">Használati útmutató</button>
+            </nav>
+        </header>
+
+        <main class="app-main">
+            <section id="home" class="tab-content active">
+                <h2>Kezdőoldal</h2>
+                <!-- TODO -->
+            </section>
+
+            <section id="about" class="tab-content">
+                <h2>A szerzőről</h2>
+                <!-- TODO -->
+            </section>
+
+            <section id="guide" class="tab-content">
+                <h2>Használati útmutató</h2>
+                <!-- TODO -->
+            </section>
+        </main>
+
+        <footer class="app-footer">
+            <p>Utazási iroda</p>
+        </footer>
+    </div>
+
     <script src="script.js"></script>
 </body>
 </html>
