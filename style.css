@@ -51,5 +51,20 @@ footer {
     padding: 10px;
 }
 
+.container{
+    text-align: center;
+    background: rgba(37, 37, 37, 0.61);
+    width: 50%;
+    margin: 0 auto;
+    padding: 2px;
+}
 
+select, option{
+    color:black;
+}
+select{
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
 
