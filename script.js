@@ -18,4 +18,27 @@ function initTabs() {
     });
 }
 
-document.addEventListener('DOMContentLoaded', initTabs);
+document.addEventListener('DOMContentLoaded', function() {
+    initTabs();
+
+    var dropdown = document.getElementById("city-select");
+    var iframeContainer = document.getElementById("iframe-container");
+
+    function updateIframe() {
+        iframeContainer.innerHTML = "";
+        var iframe = document.createElement("iframe");
+        iframe.src = "https://naslovi.net/vremenska-prognoza/" + dropdown.value;
+        iframe.width = "600px";
+        iframe.height = "600px";
+        iframe.style.border = "1px solid black";
+
+        iframeContainer.appendChild(iframe);
+    }
+
+    dropdown.addEventListener("change", updateIframe);
+    updateIframe(); 
+});
+
+
+
+
